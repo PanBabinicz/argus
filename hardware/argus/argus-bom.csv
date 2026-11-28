@@ -1,0 +1,7 @@
+Reference,Qty,Value,Footprint,Description,MPN,Supplier,Supplier PN,Link
+"C1, C4",2,100n,Capacitor_SMD:C_0603_1608Metric,Capacitor (decoupling),Generic 0603 X7R 50V MLCC,,,fill in
+"C2, C3",2,20p,Capacitor_SMD:C_0603_1608Metric,Capacitor (crystal load),Generic 0603 C0G/NP0 50V MLCC,,,fill in
+"J1, J2, J3, J4, J5",5,Conn_01x01,Connector_Pin:Pin_D0.7mm_L6.5mm_W1.8mm_FlatFork,Flat-fork connector pad,N/A - PCB pad,,,
+SW1,1,SW_SPST,Button_Switch_SMD:SW_SPST_EVQPE1,Tactile push button (SPST),Panasonic EVQ-PE1 series (NRFND - pick an active equivalent),,,fill in
+U1,1,CH32V003FxPx,Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm,32-bit RISC-V microcontroller,CH32V003F4P6 (WCH),LCSC,C5187096,https://www.lcsc.com/product-detail/C5187096.html
+X1,1,24MHZ,Crystal:Crystal_SMD_2520-4Pin_2.5x2.0mm,"Crystal oscillator (24 MHz, 20 pF load, 2.5x2.0 mm 4-SMD)",FC2BSBBMM24.0-T3 (Fox Electronics),Mouser,FC2BSBBMM24.0-T3,https://www.mouser.com/access/?pn=FC2BSBBMM24.0-T3

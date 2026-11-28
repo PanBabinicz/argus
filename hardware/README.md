@@ -21,6 +21,8 @@ decoupling, a reset/user button, and a handful of I/O pads.
 | SW1     | Tactile button (SPST)      | EVQ-PE1 SMD                             | 1   |
 | J1–J5   | Pads: VCC, GND, D+, D−, DBG | Flat-fork pin, Ø0.7 mm                  | 5   |
 
+The full bill of materials is available as a CSV: [`argus/argus-bom.csv`](argus/argus-bom.csv).
+
 - **MCU:** [CH32V003](https://www.wch-ic.com/products/CH32V003.html) — 32-bit RISC-V (RV32EC), 48 MHz core, 16 KB flash / 2 KB SRAM.
 - **Clock:** external 24 MHz crystal (C2/C3 load caps).
 - **Power:** +5 V supply rail.
