@@ -19,6 +19,12 @@ The firmware pipeline, end to end:
 
 _TODO: fill in the details of each stage._
 
+## Toolchain
+
+Initial board bring-up uses [ch32fun](https://github.com/cnlohr/ch32fun) — a minimal
+open-source environment (GCC RISC-V toolchain, headers, and the `minichlink` flasher)
+for the CH32V003.
+
 ## Build
 
 _TODO: how to compile the firmware._
