@@ -44,6 +44,24 @@ much can be logged and how the capture buffer is sized.
 
 _TODO: notes on flash budget and log capacity._
 
+## Rust Port
+
+A secondary goal of this project is to learn embedded Rust by re-implementing the
+firmware for the CH32V003 after the initial C bring-up. The plan:
+
+- Bring the board up in C with ch32fun first, to validate the hardware and the
+  capture/log/replay pipeline.
+- Re-implement incrementally in Rust (`no_std`, bare-metal), porting one stage at a
+  time and checking behaviour against the C version.
+
+Useful crates from the [ch32-rs](https://github.com/ch32-rs) ecosystem:
+
+- [`qingke`](https://github.com/ch32-rs/qingke) — low-level access to the QingKe RISC-V core.
+- [`qingke-rt`](https://github.com/ch32-rs/qingke) — runtime/startup (vector table, `mtvec`, 1 KB entry alignment).
+- [`ch32-hal`](https://github.com/ch32-rs/ch32-hal) — HAL and PAC for the CH32 family, with optional [Embassy](https://embassy.dev/) async support.
+
+_TODO: track porting progress here as each stage moves from C to Rust._
+
 ## Project Layout
 
 _TODO: source tree map once the firmware sources are in place._
