@@ -7,9 +7,20 @@
 > logs them to flash, all from a minimal footprint built on bare-metal firmware
 > and a custom PCB.
 
+![Argus PCB](hardware/screenshots/argus_pcb_front.png)
+
 > [!NOTE]
 > **Please bear in mind that the workspace was primarily created for enjoyment
 > and educational endeavors.**
+
+## Table of Contents
+
+- [Features](#-features)
+- [Status](#-status)
+- [Repository Layout](#-repository-layout)
+- [Legal & Ethical Notice](#-legal--ethical-notice)
+- [References & Acknowledgements](#-references--acknowledgements)
+- [License](#license)
 
 ## ✨ Features
 
