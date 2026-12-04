@@ -1,6 +1,7 @@
 # Argus
 
 [![GitHub tag (with filter)](https://img.shields.io/github/v/tag/PanBabinicz/argus?style=plastic&label=latest)](https://github.com/PanBabinicz/argus/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=plastic)](LICENSE)
 
 > **Argus** is a tiny keylogger built around the [CH32V003](https://www.wch-ic.com/products/CH32V003.html),
 > a low-cost 32-bit RISC-V microcontroller. It captures keystrokes and discreetly
