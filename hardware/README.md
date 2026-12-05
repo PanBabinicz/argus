@@ -58,3 +58,7 @@ Also available as a PDF: [`argus/schematic.pdf`](argus/schematic.pdf).
 
 ![Front](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_front.png)
 ![Rear](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_rear.png)
+
+### Assembled Board
+
+![Assembled](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_front_assembled.png)
