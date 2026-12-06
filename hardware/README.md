@@ -44,7 +44,7 @@ The full bill of materials is available as a CSV: [`argus/argus-bom.csv`](argus/
 
 ## 📐 Schematic
 
-![Schematic](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/schematic.png)
+![SCHEMATIC](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/schematic.png)
 
 Also available as a PDF: [`argus/schematic.pdf`](argus/schematic.pdf).
 
@@ -56,9 +56,10 @@ Also available as a PDF: [`argus/schematic.pdf`](argus/schematic.pdf).
 
 ### KiCAD 3D Model
 
-![Front](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_front.png)
-![Rear](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_rear.png)
+![FRONT](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_front.png)
+![REAR](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_rear.png)
 
 ### Assembled Board
 
-![Assembled](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_front_assembled.png)
+![ASSEMBLED-ZOOMED-OUT](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_front_assembled_zoomed_out.png)
+![ASSEMBLED](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_front_assembled.png)
