@@ -44,6 +44,24 @@ much can be logged and how the capture buffer is sized.
 
 _TODO: notes on flash budget and log capacity._
 
+## Testing
+
+Most of the firmware logic is tested on the host, with hardware access hidden behind
+thin interfaces (fakes in tests, real drivers on the target).
+
+- **Host unit tests** — pure logic compiled and run on a PC: HID decode, scancode
+  mapping, the flash-log ring buffer (backed by a RAM fake), and trigger-combo
+  detection.
+- **Test vectors** — real USB traffic captured once (logic analyzer / second MCU),
+  saved as fixtures, and fed into the decoder so the decode path is tested with real
+  data without the chip in the loop.
+- **On-target checks** — the parts that can't be faked: USB sampling timing and real
+  flash erase/write cycles, verified via SWIO `printf` dumps and keystroke-loopback
+  read-back.
+- **CI** — host unit tests run on every push.
+
+_TODO: pick a test framework and fill in the commands._
+
 ## Rust Port
 
 A secondary goal of this project is to learn embedded Rust by re-implementing the
