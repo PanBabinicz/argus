@@ -59,6 +59,9 @@ thin interfaces (fakes in tests, real drivers on the target).
   flash erase/write cycles, verified via SWIO `printf` dumps and keystroke-loopback
   read-back.
 - **CI** — host unit tests run on every push.
+- **Hardware-in-the-loop (planned)** — a Raspberry Pi set up as a self-hosted CI
+  runner, wired to the board (flash via the DBG/SWIO pad, drive/observe USB), to
+  run on-target tests automatically on each push.
 
 _TODO: pick a test framework and fill in the commands._
 
