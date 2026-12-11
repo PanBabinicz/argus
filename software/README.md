@@ -63,6 +63,30 @@ thin interfaces (fakes in tests, real drivers on the target).
   runner, wired to the board (flash via the DBG/SWIO pad, drive/observe USB), to
   run on-target tests automatically on each push.
 
+### Pipeline
+
+The pipeline runs on **GitHub Actions**: host unit tests and the build run on
+GitHub-hosted runners for every push and pull request, while hardware-in-the-loop
+tests run on the self-hosted Raspberry Pi — and only for trusted events, so untrusted
+fork PRs never reach the board.
+
+```mermaid
+flowchart TD
+    A["Push / Pull Request"] --> B["GitHub Actions"]
+    B --> C["GitHub-hosted runner"]
+    C --> C1["Build firmware"]
+    C --> C2["Host unit tests"]
+    B --> D{"Trusted event?"}
+    D -- "no (fork PR)" --> E["Host tests only - skip HIL"]
+    D -- "yes (push / label)" --> F["Self-hosted runner: Raspberry Pi"]
+    F --> F1["Flash board via DBG/SWIO"]
+    F1 --> F2["Inject keystrokes over USB"]
+    F2 --> F3["Read back flash log and assert"]
+    C1 --> G["Status checks"]
+    C2 --> G
+    F3 --> G
+```
+
 _TODO: pick a test framework and fill in the commands._
 
 ## Rust Port
