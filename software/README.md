@@ -4,11 +4,11 @@ Firmware for the Argus keylogger, running bare-metal on the CH32V003 RISC-V MCU.
 It sniffs the tapped USB data lines, decodes keystrokes, logs them to flash, and
 replays them to the user on a chosen key combination.
 
-## Overview
+## 📖 Overview
 
 _TODO: short description of the firmware and its responsibilities._
 
-## How It Works
+## ⚙️ How It Works
 
 The firmware pipeline, end to end:
 
@@ -19,32 +19,32 @@ The firmware pipeline, end to end:
 
 _TODO: fill in the details of each stage._
 
-## Toolchain
+## 🧰 Toolchain
 
 Initial board bring-up uses [ch32fun](https://github.com/cnlohr/ch32fun) — a minimal
 open-source environment (GCC RISC-V toolchain, headers, and the `minichlink` flasher)
 for the CH32V003.
 
-## Build
+## 🔨 Build
 
 _TODO: how to compile the firmware._
 
-## Flash
+## ⚡ Flash
 
 _TODO: how to program the board over single-wire debug (DBG / SWIO pad)._
 
-## Configuration
+## 🔧 Configuration
 
 _TODO: where the trigger key combination and flash-layout constants are defined._
 
-## Memory Constraints
+## 📦 Memory Constraints
 
 The CH32V003 provides only **16 KB flash** and **2 KB SRAM**, which bounds how
 much can be logged and how the capture buffer is sized.
 
 _TODO: notes on flash budget and log capacity._
 
-## Testing
+## 🧪 Testing
 
 Most of the firmware logic is tested on the host, with hardware access hidden behind
 thin interfaces (fakes in tests, real drivers on the target).
@@ -63,7 +63,7 @@ thin interfaces (fakes in tests, real drivers on the target).
   runner, wired to the board (flash via the DBG/SWIO pad, drive/observe USB), to
   run on-target tests automatically on each push.
 
-### Pipeline
+### 🔄 Pipeline
 
 The pipeline runs on **GitHub Actions**: host unit tests and the build run on
 GitHub-hosted runners for every push and pull request, while hardware-in-the-loop
@@ -89,7 +89,7 @@ flowchart TD
 
 _TODO: pick a test framework and fill in the commands._
 
-## Rust Port
+## 🦀 Rust Port
 
 A secondary goal of this project is to learn embedded Rust by re-implementing the
 firmware for the CH32V003 after the initial C bring-up. The plan:
@@ -107,6 +107,6 @@ Useful crates from the [ch32-rs](https://github.com/ch32-rs) ecosystem:
 
 _TODO: track porting progress here as each stage moves from C to Rust._
 
-## Project Layout
+## 📂 Project Layout
 
 _TODO: source tree map once the firmware sources are in place._
