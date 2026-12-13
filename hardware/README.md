@@ -54,12 +54,12 @@ Also available as a PDF: [`argus/schematic.pdf`](argus/schematic.pdf).
 > These models provide a clear visual reference for component placement,
 > board layout, and connector orientation.
 
-### KiCAD 3D Model
+### 🖼️ KiCAD 3D Model
 
 ![FRONT](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_front.png)
 ![REAR](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_rear.png)
 
-### Assembled Board
+### 📷 Assembled Board
 
 ![ASSEMBLED-ZOOMED-OUT](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_front_assembled_zoomed_out.png)
 ![ASSEMBLED](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_front_assembled.png)
