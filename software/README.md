@@ -15,7 +15,7 @@ The firmware pipeline, end to end:
 1. **Capture** — sample the USB D+/D− lines tapped inline on the cable.
 2. **Decode** — reconstruct USB HID reports into keystrokes.
 3. **Log** — append captured keys to on-chip flash.
-4. **Replay** — on a trigger key combination, play the stored keys back to the user.
+4. **Replay** — on the trigger combination (`Ctrl+P` pressed three times), play the stored keys back to the user.
 
 _TODO: fill in the details of each stage._
 
@@ -35,7 +35,9 @@ _TODO: how to program the board over single-wire debug (DBG / SWIO pad)._
 
 ## 🔧 Configuration
 
-_TODO: where the trigger key combination and flash-layout constants are defined._
+The trigger combination is **`Ctrl+P` pressed three times**.
+
+_TODO: where the trigger combination and flash-layout constants are defined in the source._
 
 ## 📦 Memory Constraints
 

@@ -29,7 +29,7 @@
 - Captures keystrokes by sniffing the USB data lines and logs them to on-chip flash.
 - Runs on a bare-metal [CH32V003](https://www.wch-ic.com/products/CH32V003.html) 32-bit RISC-V MCU clocked by a 24 MHz crystal.
 - Powered straight from the USB +5 V rail — no battery needed.
-- Replays the captured keystrokes back to the user on a chosen key combination.
+- Replays the captured keystrokes back to the user on a trigger combination (`Ctrl+P` ×3).
 - On-board button for reset.
 - Tiny two-layer PCB that hides inside a cable or connector shell.
 
