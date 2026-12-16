@@ -10,8 +10,7 @@
 
 The name comes from **Argus Panoptes**, the hundred-eyed giant of Greek mythology
 whose epithet *Panoptes* means "all-seeing." Set by Hera as an ever-watchful guardian,
-he could keep some of his eyes open even while asleep — a fitting namesake for a device
-built to quietly watch everything that gets typed.
+he could keep some of his eyes open even while asleep.
 
 ![Argus PCB](hardware/screenshots/argus_pcb_front.png)
 
