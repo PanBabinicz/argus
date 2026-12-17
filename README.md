@@ -1,5 +1,9 @@
 # Argus
 
+<p align="center">
+  <img src="assets/argus_logo.svg" alt="Argus logo" width="160">
+</p>
+
 [![GitHub tag (with filter)](https://img.shields.io/github/v/tag/PanBabinicz/argus?style=plastic&label=latest)](https://github.com/PanBabinicz/argus/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=plastic)](LICENSE)
 
