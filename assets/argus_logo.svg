@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Argus logo">
-  <g fill="none" stroke="#111111" stroke-width="5" stroke-linecap="round">
+  <g fill="none" stroke="#808080" stroke-width="5" stroke-linecap="round">
     <ellipse cx="100" cy="100" rx="78" ry="28" transform="rotate(32 100 100)"/>
     <ellipse cx="100" cy="100" rx="78" ry="28" transform="rotate(-32 100 100)"/>
   </g>
-  <g fill="none" stroke="#111111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="#808080" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
     <path d="M66 96 Q100 64 134 96 Q100 128 66 96 Z" fill="#ffffff"/>
     <circle cx="100" cy="96" r="17"/>
   </g>
-  <circle cx="100" cy="96" r="8" fill="#111111"/>
+  <circle cx="100" cy="96" r="8" fill="#808080"/>
   <circle cx="94" cy="90" r="3" fill="#ffffff"/>
-  <g fill="#111111">
+  <g fill="#808080">
     <circle cx="34" cy="141" r="5"/>
     <circle cx="166" cy="141" r="5"/>
   </g>
-  <g fill="#111111" font-family="Menlo, Consolas, monospace" font-weight="700" font-size="14" text-anchor="middle">
+  <g fill="#808080" font-family="Menlo, Consolas, monospace" font-weight="700" font-size="14" text-anchor="middle">
     <text x="58" y="136">D+</text>
     <text x="142" y="136">D&#8722;</text>
   </g>
