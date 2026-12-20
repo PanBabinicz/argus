@@ -1,20 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Argus logo">
-  <g fill="none" stroke="#808080" stroke-width="5" stroke-linecap="round">
-    <ellipse cx="100" cy="100" rx="78" ry="28" transform="rotate(32 100 100)"/>
-    <ellipse cx="100" cy="100" rx="78" ry="28" transform="rotate(-32 100 100)"/>
-  </g>
-  <g fill="none" stroke="#808080" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M66 96 Q100 64 134 96 Q100 128 66 96 Z" fill="#ffffff"/>
-    <circle cx="100" cy="96" r="17"/>
-  </g>
-  <circle cx="100" cy="96" r="8" fill="#808080"/>
-  <circle cx="94" cy="90" r="3" fill="#ffffff"/>
   <g fill="#808080">
-    <circle cx="34" cy="141" r="5"/>
-    <circle cx="166" cy="141" r="5"/>
+    <!-- left pins -->
+    <rect x="6" y="44.5"  width="20" height="9" rx="2"/>
+    <rect x="6" y="78.5"  width="20" height="9" rx="2"/>
+    <rect x="6" y="112.5" width="20" height="9" rx="2"/>
+    <rect x="6" y="146.5" width="20" height="9" rx="2"/>
+    <!-- right pins -->
+    <rect x="174" y="44.5"  width="20" height="9" rx="2"/>
+    <rect x="174" y="78.5"  width="20" height="9" rx="2"/>
+    <rect x="174" y="112.5" width="20" height="9" rx="2"/>
+    <rect x="174" y="146.5" width="20" height="9" rx="2"/>
+    <!-- top pins -->
+    <rect x="44.5"  y="6" width="9" height="20" rx="2"/>
+    <rect x="78.5"  y="6" width="9" height="20" rx="2"/>
+    <rect x="112.5" y="6" width="9" height="20" rx="2"/>
+    <rect x="146.5" y="6" width="9" height="20" rx="2"/>
+    <!-- bottom pins -->
+    <rect x="44.5"  y="174" width="9" height="20" rx="2"/>
+    <rect x="78.5"  y="174" width="9" height="20" rx="2"/>
+    <rect x="112.5" y="174" width="9" height="20" rx="2"/>
+    <rect x="146.5" y="174" width="9" height="20" rx="2"/>
   </g>
-  <g fill="#808080" font-family="Menlo, Consolas, monospace" font-weight="700" font-size="14" text-anchor="middle">
-    <text x="58" y="136">D+</text>
-    <text x="142" y="136">D&#8722;</text>
+  <!-- IC body -->
+  <rect x="26" y="26" width="148" height="148" rx="14" fill="none" stroke="#808080" stroke-width="4"/>
+  <circle cx="44" cy="44" r="3.5" fill="#808080"/>
+  <!-- orbits -->
+  <g fill="none" stroke="#808080" stroke-width="5" stroke-linecap="round">
+    <ellipse cx="100" cy="100" rx="64" ry="24" transform="rotate(32 100 100)"/>
+    <ellipse cx="100" cy="100" rx="64" ry="24" transform="rotate(-32 100 100)"/>
+  </g>
+  <!-- eye -->
+  <g fill="none" stroke="#808080" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 100 Q100 72 130 100 Q100 128 70 100 Z" fill="#ffffff"/>
+    <circle cx="100" cy="100" r="15"/>
+  </g>
+  <circle cx="100" cy="100" r="7" fill="#808080"/>
+  <circle cx="95" cy="95" r="2.6" fill="#ffffff"/>
+  <!-- data-line pads + labels -->
+  <g fill="#808080">
+    <circle cx="54" cy="134" r="4.5"/>
+    <circle cx="146" cy="134" r="4.5"/>
+  </g>
+  <g fill="#808080" font-family="Menlo, Consolas, monospace" font-weight="700" font-size="13" text-anchor="middle">
+    <text x="71" y="134">D+</text>
+    <text x="129" y="134">D&#8722;</text>
   </g>
 </svg>
