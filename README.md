@@ -47,6 +47,7 @@ Early work in progress — hardware first revision is done, firmware is in devel
 
 - [x] Hardware v1 — schematic, PCB layout, fab-ready Gerbers
 - [x] Assembly — solder components onto the board
+- [x] Setup — toolchain installation
 - [ ] Firmware — USB keystroke capture
 - [ ] Logging captured keys to flash
 - [ ] Replay on key combination
