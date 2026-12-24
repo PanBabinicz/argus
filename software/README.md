@@ -75,13 +75,13 @@ fork PRs never reach the board.
 ```mermaid
 flowchart TD
     A["Push / Pull Request"] --> B["GitHub Actions"]
-    B --> C["GitHub-hosted runner"]
-    C --> C1["Build firmware"]
-    C --> C2["Host unit tests"]
-    B --> D{"Trusted event?"}
-    D -- "no (fork PR)" --> E["Host tests only - skip HIL"]
-    D -- "yes (push / label)" --> F["Self-hosted runner: Raspberry Pi"]
-    F --> F1["Flash board via DBG/SWIO"]
+    B  --> C["GitHub-hosted runner"]
+    C  --> C1["Build firmware"]
+    C  --> C2["Host unit tests"]
+    B  --> D{"Trusted event?"}
+    D  --  "no (fork PR)" --> E["Host tests only - skip HIL"]
+    D  --  "yes (push / label)" --> F["Self-hosted runner: Raspberry Pi"]
+    F  --> F1["Flash board via DBG/SWIO"]
     F1 --> F2["Inject keystrokes over USB"]
     F2 --> F3["Read back flash log and assert"]
     C1 --> G["Status checks"]
