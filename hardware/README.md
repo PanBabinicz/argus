@@ -13,12 +13,12 @@ crystal for accurate timing. The design is deliberately small: one MCU, its cloc
 decoupling, a reset/user button, and a handful of I/O pads.
 
 | Ref     | Part                       | Value / Package                         | Qty |
-|---------|----------------------------|-----------------------------------------|-----|
-| U1      | CH32V003FxPx (RISC-V MCU)  | TSSOP-20, 4.4×6.5 mm, 0.65 mm pitch     | 1   |
-| X1      | Crystal                    | 24 MHz, SMD 2520 4-pin (2.5×2.0 mm)     | 1   |
-| C2, C3  | Load capacitors            | 20 pF, 0603                             | 2   |
-| C1, C4  | Decoupling capacitors      | 100 nF, 0603                            | 2   |
-| SW1     | Tactile button (SPST)      | EVQ-PE1 SMD                             | 1   |
+|---------|-----------------------------|-----------------------------------------|-----|
+| U1      | CH32V003FxPx (RISC-V MCU)   | TSSOP-20, 4.4×6.5 mm, 0.65 mm pitch     | 1   |
+| X1      | Crystal                     | 24 MHz, SMD 2520 4-pin (2.5×2.0 mm)     | 1   |
+| C2, C3  | Load capacitors             | 20 pF, 0603                             | 2   |
+| C1, C4  | Decoupling capacitors       | 100 nF, 0603                            | 2   |
+| SW1     | Tactile button (SPST)       | EVQ-PE1 SMD                             | 1   |
 | J1–J5   | Pads: VCC, GND, D+, D−, DBG | Flat-fork pin, Ø0.7 mm                  | 5   |
 
 The full bill of materials is available as a CSV: [`argus/argus-bom.csv`](argus/argus-bom.csv).
