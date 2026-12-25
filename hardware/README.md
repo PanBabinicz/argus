@@ -63,3 +63,9 @@ Also available as a PDF: [`argus/schematic.pdf`](argus/schematic.pdf).
 
 ![ASSEMBLED-ZOOMED-OUT](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_front_assembled_zoomed_out.png)
 ![ASSEMBLED](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_front_assembled.png)
+
+### 🔌 Wired to a WCH-Link
+
+Argus connected to a WCH-Link programmer via the DBG (SWIO) pad for flashing and debugging.
+
+![WCH-LINK](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_with_wch_link.jpg)
