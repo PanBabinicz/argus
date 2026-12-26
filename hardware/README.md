@@ -69,3 +69,26 @@ Also available as a PDF: [`argus/schematic.pdf`](argus/schematic.pdf).
 Argus connected to a WCH-Link programmer via the DBG (SWIO) pad for flashing and debugging.
 
 ![WCH-LINK](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_with_wch_link.jpg)
+
+## 🔬 Bring-up
+
+First firmware bring-up on the assembled board — a blinky to validate the toolchain,
+clock, and flashing, verified on an oscilloscope.
+
+### 🪛 PD4 Wired Out
+
+PD4 broken out with a flying lead so the blink output can be probed.
+
+![PD4-WIRED-OUT](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_pd4_wired_out.jpg)
+
+### 💡 Blink Setup
+
+The blinky test setup driving PD4.
+
+![BLINK-SETUP](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_blink_setup.jpg)
+
+### 📈 Oscilloscope Verification
+
+The PD4 blink output captured on the oscilloscope, confirming the firmware runs.
+
+![BLINK-OSC](https://github.com/PanBabinicz/argus/blob/master/hardware/screenshots/argus_pcb_blink_osc.jpg)
