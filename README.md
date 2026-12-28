@@ -45,8 +45,8 @@ he could keep some of his eyes open even while asleep.
 
 Early work in progress — hardware first revision is done, firmware is in development.
 
-- [x] Hardware v1 — schematic, PCB layout, fab-ready Gerbers
-- [x] Assembly — solder components onto the board
+- [x] Hardware v1 — [schematic](hardware/README.md#-schematic), PCB layout, fab-ready Gerbers
+- [x] Assembly — solder components onto the [board](hardware/README.md#-assembled-board)
 - [x] Setup — toolchain installation, minichlink connect and use
 - [x] Bring-up — blinky on PD4, verified on an [oscilloscope](hardware/README.md#-oscilloscope-verification)
 - [ ] Firmware — USB keystroke capture
