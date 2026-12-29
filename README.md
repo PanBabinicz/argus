@@ -82,6 +82,7 @@ explicit consent is illegal in most jurisdictions.
 - [CH32V003 datasheet](https://www.wch-ic.com/downloads/CH32V003DS0_PDF.html) and [reference manual](https://www.wch-ic.com/downloads/CH32V003RM_PDF.html) — WCH.
 - [CH32V003 product page](https://www.wch-ic.com/products/CH32V003.html) — WCH.
 - [Device Class Definition for HID 1.11](https://www.usb.org/hid) — USB Implementers Forum.
+- [ch32fun](https://github.com/cnlohr/ch32fun) — open-source CH32V003 toolchain, headers, and `minichlink` flasher.
 
 ## License
 
