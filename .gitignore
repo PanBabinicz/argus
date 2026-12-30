@@ -5,3 +5,12 @@
 # argus-backups directory
 #
 hardware/argus/argus-backups/*
+
+#
+# Build artifacts
+#
+software/app/*.elf
+software/app/*.bin
+software/app/*.hex
+software/app/*.lst
+software/app/*.map
