@@ -1,11 +1,8 @@
 #include "ch32fun.h"
 #include <stdio.h>
 
-// use defines to make more meaningful names for our GPIO pins
-#define PIN_1 PD0
-#define PIN_K PD4
-#define PIN_BOB PD6
-#define PIN_KEVIN PC0
+#define PIN_D_POS   PC6
+#define PIN_D_NEG   PC7
 
 int main()
 {
@@ -13,22 +10,33 @@ int main()
 
 	funGpioInitAll(); // Enable GPIOs
 	
-	funPinMode( PIN_1,     GPIO_Speed_10MHz | GPIO_CNF_OUT_PP ); // Set PIN_1 to output
-	funPinMode( PIN_K,     GPIO_Speed_10MHz | GPIO_CNF_OUT_PP ); // Set PIN_K to output
-	funPinMode( PIN_BOB,   GPIO_Speed_10MHz | GPIO_CNF_OUT_PP ); // Set PIN_BOB to output
-	funPinMode( PIN_KEVIN, GPIO_Speed_10MHz | GPIO_CNF_OUT_PP ); // Set PIN_KEVIN to output
+	funPinMode( PIN_D_POS, GPIO_Speed_10MHz | GPIO_CNF_IN_PUPD );
+	funPinMode( PIN_D_NEG, GPIO_Speed_10MHz | GPIO_CNF_OUT_OD );
 
 	while(1)
 	{
-		funDigitalWrite( PIN_1,     FUN_HIGH ); // Turn on PIN_1
-		funDigitalWrite( PIN_K,     FUN_HIGH ); // Turn on PIN_K
-		funDigitalWrite( PIN_BOB,   FUN_HIGH ); // Turn on PIN_BOB
-		funDigitalWrite( PIN_KEVIN, FUN_HIGH ); // Turn on PIN_KEVIN
+		funDigitalWrite( PIN_D_NEG, FUN_HIGH );
+        if ( funDigitalRead( PIN_D_POS ) == 1U)
+        {
+            printf("good HIGH\n\r");
+        }
+        else
+        {
+            printf("bad LOW\n\r");
+        }
+
 		Delay_Ms( 250 );
-		funDigitalWrite( PIN_1,     FUN_LOW );  // Turn off PIN_1
-		funDigitalWrite( PIN_K,     FUN_LOW );  // Turn off PIN_K
-		funDigitalWrite( PIN_BOB,   FUN_LOW );  // Turn off PIN_BOB
-		funDigitalWrite( PIN_KEVIN, FUN_LOW );  // Turn off PIN_KEVIN
+
+		funDigitalWrite( PIN_D_NEG, FUN_LOW );
+        if ( funDigitalRead( PIN_D_POS ) == 1U)
+        {
+            printf("bad HIGH\n\r");
+        }
+        else
+        {
+            printf("good LOW\n\r");
+        }
+
 		Delay_Ms( 250 );
 	}
 }
