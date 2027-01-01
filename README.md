@@ -49,6 +49,7 @@ Early work in progress — hardware first revision is done, firmware is in devel
 - [x] Assembly — solder components onto the [board](hardware/README.md#-assembled-board)
 - [x] Setup — toolchain installation, minichlink connect and use
 - [x] Bring-up — blinky on PD4, verified on an [oscilloscope](hardware/README.md#-oscilloscope-verification)
+- [ ] Fix the minichlink
 - [ ] Firmware — USB keystroke capture
 - [ ] Logging captured keys to flash
 - [ ] Replay on key combination
